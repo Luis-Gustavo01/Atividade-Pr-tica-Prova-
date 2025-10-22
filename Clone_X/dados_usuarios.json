@@ -1,0 +1,20 @@
+[
+    {
+        "nome_completo": "Lu\u00eds Gustavo",
+        "username": "Luis011",
+        "email": "ribeirodeoliveiral934@gmail.com",
+        "senha": "$2y$10$2kmJhMAWmHC4yA\/HVZGa5uBOzTOhFfxwHAcOjDVczZxM7iumxICHi",
+        "data_nasc": "2004-12-23",
+        "genero": "Masculino",
+        "id": "68f89eff55c2a"
+    },
+    {
+        "nome_completo": "Joaquim",
+        "username": "jj2",
+        "email": "joaquim@gmail.com",
+        "senha": "$2y$10$RxP9igN14MHHwELABf3IG.HY1DRKNgAyVlWZP8mTQmfwhq8cPnB2W",
+        "data_nasc": "2001-01-01",
+        "genero": "Masculino",
+        "id": "68f8ab8282a79"
+    }
+]
